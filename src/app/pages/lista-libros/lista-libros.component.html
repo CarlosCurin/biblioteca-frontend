@@ -1,0 +1,22 @@
+<h2>📚 Lista de Libros</h2>
+
+<table border="1" cellpadding="5">
+  <thead style="background-color:#2ecc71; color:white;">
+    <tr>
+      <th>Título</th>
+      <th>Autor</th>
+      <th>Categoría</th>
+      <th>Disponible</th>
+      <th>Acción</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let libro of servicio.libros()">
+      <td>{{ libro.titulo }}</td>
+      <td>{{ libro.autor }}</td>
+      <td>{{ libro.categoria }}</td>
+      <td>{{ libro.disponible ? 'Sí' : 'No' }}</td>
+      <td><button (click)="eliminar(libro._id)">🗑️ Eliminar</button></td>
+    </tr>
+  </tbody>
+</table>

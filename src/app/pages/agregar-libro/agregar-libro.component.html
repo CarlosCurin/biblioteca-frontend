@@ -1,0 +1,14 @@
+<h2>➕ Agregar Libro</h2>
+
+<form (ngSubmit)="guardar()">
+  <label>Título:</label><br>
+  <input [(ngModel)]="libro.titulo" name="titulo" required><br><br>
+
+  <label>Autor:</label><br>
+  <input [(ngModel)]="libro.autor" name="autor" required><br><br>
+
+  <label>Categoría:</label><br>
+  <input [(ngModel)]="libro.categoria" name="categoria" required><br><br>
+
+  <button type="submit">Guardar</button>
+</form>

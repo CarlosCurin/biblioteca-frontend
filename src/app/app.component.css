@@ -1,0 +1,28 @@
+/* 🎨 Estilos generales del sistema */
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f0fff4; /* verde muy suave */
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+app-inicio {
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 60%;
+}
+
+h1 {
+  color: #2e7d32; /* verde principal */
+  margin-bottom: 20px;
+}
+
+p {
+  color: #555;
+}
